@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:57:03.707Z",
+  "generatedAt": "2026-12-10T05:20:15.714Z",
   "weeks": [
     "2026-07-08",
     "2026-07-15",
@@ -22,14 +22,15 @@
     "2026-11-11",
     "2026-11-18",
     "2026-11-25",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-09"
   ],
   "locations": [
     "blue-oaks",
     "granite-bay",
     "rocklin"
   ],
-  "latestWeek": "2026-12-02",
+  "latestWeek": "2026-12-09",
   "priceHistory": [
     {
       "sku": "1328-515",
@@ -383,6 +384,11 @@
             "week": "2026-11-25",
             "price": 2.99,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 0.5
           }
         ],
         "granite-bay": [
@@ -405,6 +411,11 @@
             "week": "2026-11-25",
             "price": 2.99,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 0.5
           }
         ],
         "rocklin": [
@@ -427,6 +438,11 @@
             "week": "2026-11-25",
             "price": 2.99,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 0.5
           }
         ]
       }
@@ -1073,6 +1089,12 @@
             "price": 5.99,
             "save": 1,
             "unitPrice": 0.3744
+          },
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 1,
+            "unitPrice": 0.3744
           }
         ],
         "granite-bay": [
@@ -1105,6 +1127,12 @@
             "price": 5.99,
             "save": 1,
             "unitPrice": 0.3744
+          },
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 1,
+            "unitPrice": 0.3744
           }
         ],
         "rocklin": [
@@ -1134,6 +1162,12 @@
           },
           {
             "week": "2026-11-04",
+            "price": 5.99,
+            "save": 1,
+            "unitPrice": 0.3744
+          },
+          {
+            "week": "2026-12-09",
             "price": 5.99,
             "save": 1,
             "unitPrice": 0.3744
@@ -1601,6 +1635,12 @@
             "price": 9.99,
             "save": 3,
             "unitPrice": 0.6244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.99,
+            "save": 2,
+            "unitPrice": 0.6869
           }
         ],
         "granite-bay": [
@@ -1633,6 +1673,12 @@
             "price": 9.99,
             "save": 3,
             "unitPrice": 0.6244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.99,
+            "save": 2,
+            "unitPrice": 0.6869
           }
         ],
         "rocklin": [
@@ -1665,6 +1711,12 @@
             "price": 9.99,
             "save": 3,
             "unitPrice": 0.6244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.99,
+            "save": 2,
+            "unitPrice": 0.6869
           }
         ]
       }
@@ -2539,6 +2591,11 @@
             "price": 9.99,
             "save": 2,
             "unitPrice": 1.2488
+          },
+          {
+            "week": "2026-12-09",
+            "price": 8.99,
+            "save": 3
           }
         ],
         "granite-bay": [
@@ -2552,6 +2609,11 @@
             "price": 9.99,
             "save": 2,
             "unitPrice": 1.2488
+          },
+          {
+            "week": "2026-12-09",
+            "price": 8.99,
+            "save": 3
           }
         ],
         "rocklin": [
@@ -2565,6 +2627,11 @@
             "price": 9.99,
             "save": 2,
             "unitPrice": 1.2488
+          },
+          {
+            "week": "2026-12-09",
+            "price": 8.99,
+            "save": 3
           }
         ]
       }
@@ -2629,6 +2696,12 @@
             "price": 26.99,
             "save": 2,
             "unitPrice": 1.6869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 26.99,
+            "save": 2,
+            "unitPrice": 1.6869
           }
         ],
         "granite-bay": [
@@ -2643,6 +2716,12 @@
             "price": 26.99,
             "save": 2,
             "unitPrice": 1.6869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 26.99,
+            "save": 2,
+            "unitPrice": 1.6869
           }
         ],
         "rocklin": [
@@ -2654,6 +2733,12 @@
           },
           {
             "week": "2026-07-15",
+            "price": 26.99,
+            "save": 2,
+            "unitPrice": 1.6869
+          },
+          {
+            "week": "2026-12-09",
             "price": 26.99,
             "save": 2,
             "unitPrice": 1.6869
@@ -4362,6 +4447,12 @@
             "price": 3.99,
             "save": 0.5,
             "unitPrice": 0.2494
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 0.5,
+            "unitPrice": 0.2494
           }
         ],
         "granite-bay": [
@@ -4394,6 +4485,12 @@
             "price": 3.99,
             "save": 0.5,
             "unitPrice": 0.2494
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 0.5,
+            "unitPrice": 0.2494
           }
         ],
         "rocklin": [
@@ -4423,6 +4520,12 @@
           },
           {
             "week": "2026-10-28",
+            "price": 3.99,
+            "save": 0.5,
+            "unitPrice": 0.2494
+          },
+          {
+            "week": "2026-12-09",
             "price": 3.99,
             "save": 0.5,
             "unitPrice": 0.2494
@@ -4878,6 +4981,12 @@
             "price": 16.99,
             "save": 3,
             "unitPrice": 1.0619
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "save": 5,
+            "unitPrice": 0.9369
           }
         ],
         "granite-bay": [
@@ -4898,6 +5007,12 @@
             "price": 16.99,
             "save": 3,
             "unitPrice": 1.0619
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "save": 5,
+            "unitPrice": 0.9369
           }
         ],
         "rocklin": [
@@ -4918,6 +5033,12 @@
             "price": 16.99,
             "save": 3,
             "unitPrice": 1.0619
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "save": 5,
+            "unitPrice": 0.9369
           }
         ]
       }
@@ -5211,6 +5332,11 @@
             "week": "2026-07-15",
             "price": 7.99,
             "save": 2
+          },
+          {
+            "week": "2026-12-09",
+            "price": 7.99,
+            "save": 2
           }
         ],
         "granite-bay": [
@@ -5218,11 +5344,21 @@
             "week": "2026-07-15",
             "price": 7.99,
             "save": 2
+          },
+          {
+            "week": "2026-12-09",
+            "price": 7.99,
+            "save": 2
           }
         ],
         "rocklin": [
           {
             "week": "2026-07-15",
+            "price": 7.99,
+            "save": 2
+          },
+          {
+            "week": "2026-12-09",
             "price": 7.99,
             "save": 2
           }
@@ -5444,7 +5580,7 @@
     },
     {
       "sku": "86001118160",
-      "name": "Mybacon or Mypulledpork",
+      "name": "My Forest Meatless Proteins",
       "department": "deli",
       "series": {
         "blue-oaks": [
@@ -5452,6 +5588,11 @@
             "week": "2026-07-15",
             "price": 7.99,
             "save": 4
+          },
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 6
           }
         ],
         "granite-bay": [
@@ -5459,6 +5600,11 @@
             "week": "2026-07-15",
             "price": 7.99,
             "save": 4
+          },
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 6
           }
         ],
         "rocklin": [
@@ -5466,6 +5612,11 @@
             "week": "2026-07-15",
             "price": 7.99,
             "save": 4
+          },
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 6
           }
         ]
       }
@@ -6610,6 +6761,12 @@
             "price": 4.99,
             "save": 2,
             "unitPrice": 0.3119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 4.99,
+            "save": 2,
+            "unitPrice": 0.3119
           }
         ],
         "granite-bay": [
@@ -6648,6 +6805,12 @@
             "price": 4.99,
             "save": 2,
             "unitPrice": 0.3119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 4.99,
+            "save": 2,
+            "unitPrice": 0.3119
           }
         ],
         "rocklin": [
@@ -6683,6 +6846,12 @@
           },
           {
             "week": "2026-11-25",
+            "price": 4.99,
+            "save": 2,
+            "unitPrice": 0.3119
+          },
+          {
+            "week": "2026-12-09",
             "price": 4.99,
             "save": 2,
             "unitPrice": 0.3119
@@ -9572,6 +9741,11 @@
             "week": "2026-07-29",
             "price": 4.99,
             "save": 3
+          },
+          {
+            "week": "2026-12-09",
+            "price": 4.99,
+            "save": 3
           }
         ],
         "granite-bay": [
@@ -9579,11 +9753,21 @@
             "week": "2026-07-29",
             "price": 4.99,
             "save": 3
+          },
+          {
+            "week": "2026-12-09",
+            "price": 4.99,
+            "save": 3
           }
         ],
         "rocklin": [
           {
             "week": "2026-07-29",
+            "price": 4.99,
+            "save": 3
+          },
+          {
+            "week": "2026-12-09",
             "price": 4.99,
             "save": 3
           }
@@ -10020,8 +10204,8 @@
     },
     {
       "sku": "2",
-      "name": "Organic Mandarins",
-      "department": "produce",
+      "name": "2 Towns Ciders 6‑Packs",
+      "department": "adult-beverages",
       "series": {
         "blue-oaks": [
           {
@@ -10054,6 +10238,11 @@
             "week": "2026-11-25",
             "price": 5.99,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 5
           }
         ],
         "granite-bay": [
@@ -10087,6 +10276,11 @@
             "week": "2026-11-25",
             "price": 5.99,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 5
           }
         ],
         "rocklin": [
@@ -10120,6 +10314,11 @@
             "week": "2026-11-25",
             "price": 5.99,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 5
           }
         ]
       }
@@ -11539,6 +11738,11 @@
             "week": "2026-10-21",
             "price": 10.99,
             "save": 2
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 1
           }
         ],
         "granite-bay": [
@@ -11556,6 +11760,11 @@
             "week": "2026-10-21",
             "price": 10.99,
             "save": 2
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 1
           }
         ],
         "rocklin": [
@@ -11573,6 +11782,11 @@
             "week": "2026-10-21",
             "price": 10.99,
             "save": 2
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 1
           }
         ]
       }
@@ -11686,6 +11900,11 @@
             "week": "2026-08-05",
             "price": 6.99,
             "save": 3.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 3.5
           }
         ],
         "granite-bay": [
@@ -11693,11 +11912,21 @@
             "week": "2026-08-05",
             "price": 6.99,
             "save": 3.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 3.5
           }
         ],
         "rocklin": [
           {
             "week": "2026-08-05",
+            "price": 6.99,
+            "save": 3.5
+          },
+          {
+            "week": "2026-12-09",
             "price": 6.99,
             "save": 3.5
           }
@@ -14042,17 +14271,29 @@
           {
             "week": "2026-08-12",
             "price": null
+          },
+          {
+            "week": "2026-12-09",
+            "price": null
           }
         ],
         "granite-bay": [
           {
             "week": "2026-08-12",
             "price": null
+          },
+          {
+            "week": "2026-12-09",
+            "price": null
           }
         ],
         "rocklin": [
           {
             "week": "2026-08-12",
+            "price": null
+          },
+          {
+            "week": "2026-12-09",
             "price": null
           }
         ]
@@ -14096,6 +14337,11 @@
             "week": "2026-08-12",
             "price": 7.99,
             "save": 3.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 1.5
           }
         ],
         "granite-bay": [
@@ -14103,6 +14349,11 @@
             "week": "2026-08-12",
             "price": 7.99,
             "save": 3.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 1.5
           }
         ],
         "rocklin": [
@@ -14110,6 +14361,11 @@
             "week": "2026-08-12",
             "price": 7.99,
             "save": 3.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 1.5
           }
         ]
       }
@@ -15429,6 +15685,12 @@
             "price": 1.49,
             "save": 1,
             "unitPrice": 0.0931
+          },
+          {
+            "week": "2026-12-09",
+            "price": 1.49,
+            "save": 1,
+            "unitPrice": 0.0931
           }
         ],
         "granite-bay": [
@@ -15449,6 +15711,12 @@
             "price": 1.49,
             "save": 1,
             "unitPrice": 0.0931
+          },
+          {
+            "week": "2026-12-09",
+            "price": 1.49,
+            "save": 1,
+            "unitPrice": 0.0931
           }
         ],
         "rocklin": [
@@ -15466,6 +15734,12 @@
           },
           {
             "week": "2026-12-02",
+            "price": 1.49,
+            "save": 1,
+            "unitPrice": 0.0931
+          },
+          {
+            "week": "2026-12-09",
             "price": 1.49,
             "save": 1,
             "unitPrice": 0.0931
@@ -16502,6 +16776,12 @@
             "price": 15.99,
             "save": 1,
             "unitPrice": 0.9994
+          },
+          {
+            "week": "2026-12-09",
+            "price": 15.99,
+            "save": 1,
+            "unitPrice": 0.9994
           }
         ],
         "granite-bay": [
@@ -16522,6 +16802,12 @@
             "price": 15.99,
             "save": 1,
             "unitPrice": 0.9994
+          },
+          {
+            "week": "2026-12-09",
+            "price": 15.99,
+            "save": 1,
+            "unitPrice": 0.9994
           }
         ],
         "rocklin": [
@@ -16539,6 +16825,12 @@
           },
           {
             "week": "2026-12-02",
+            "price": 15.99,
+            "save": 1,
+            "unitPrice": 0.9994
+          },
+          {
+            "week": "2026-12-09",
             "price": 15.99,
             "save": 1,
             "unitPrice": 0.9994
@@ -16569,6 +16861,12 @@
             "price": 18.99,
             "save": 1,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 18.99,
+            "save": 1,
+            "unitPrice": 1.1869
           }
         ],
         "granite-bay": [
@@ -16589,6 +16887,12 @@
             "price": 18.99,
             "save": 1,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 18.99,
+            "save": 1,
+            "unitPrice": 1.1869
           }
         ],
         "rocklin": [
@@ -16606,6 +16910,12 @@
           },
           {
             "week": "2026-12-02",
+            "price": 18.99,
+            "save": 1,
+            "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
             "price": 18.99,
             "save": 1,
             "unitPrice": 1.1869
@@ -17085,6 +17395,12 @@
             "price": 1.99,
             "save": 1.3,
             "unitPrice": 0.1244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 1.99,
+            "save": 1.3,
+            "unitPrice": 0.1244
           }
         ],
         "granite-bay": [
@@ -17093,11 +17409,23 @@
             "price": 1.99,
             "save": 1.3,
             "unitPrice": 0.1244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 1.99,
+            "save": 1.3,
+            "unitPrice": 0.1244
           }
         ],
         "rocklin": [
           {
             "week": "2026-09-02",
+            "price": 1.99,
+            "save": 1.3,
+            "unitPrice": 0.1244
+          },
+          {
+            "week": "2026-12-09",
             "price": 1.99,
             "save": 1.3,
             "unitPrice": 0.1244
@@ -17371,6 +17699,11 @@
             "week": "2026-09-02",
             "price": 3.99,
             "save": 1.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 1.8
           }
         ],
         "granite-bay": [
@@ -17378,6 +17711,11 @@
             "week": "2026-09-02",
             "price": 3.99,
             "save": 1.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 1.8
           }
         ],
         "rocklin": [
@@ -17385,6 +17723,11 @@
             "week": "2026-09-02",
             "price": 3.99,
             "save": 1.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 1.8
           }
         ]
       }
@@ -18077,6 +18420,12 @@
             "price": 29.99,
             "save": 5,
             "unitPrice": 1.8744
+          },
+          {
+            "week": "2026-12-09",
+            "price": 30.99,
+            "save": 4,
+            "unitPrice": 1.9369
           }
         ],
         "granite-bay": [
@@ -18103,6 +18452,12 @@
             "price": 29.99,
             "save": 5,
             "unitPrice": 1.8744
+          },
+          {
+            "week": "2026-12-09",
+            "price": 30.99,
+            "save": 4,
+            "unitPrice": 1.9369
           }
         ],
         "rocklin": [
@@ -18129,6 +18484,12 @@
             "price": 29.99,
             "save": 5,
             "unitPrice": 1.8744
+          },
+          {
+            "week": "2026-12-09",
+            "price": 30.99,
+            "save": 4,
+            "unitPrice": 1.9369
           }
         ]
       }
@@ -19076,6 +19437,11 @@
             "week": "2026-09-09",
             "price": 11.99,
             "save": 5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 7
           }
         ],
         "granite-bay": [
@@ -19083,6 +19449,11 @@
             "week": "2026-09-09",
             "price": 11.99,
             "save": 5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 7
           }
         ],
         "rocklin": [
@@ -19090,6 +19461,11 @@
             "week": "2026-09-09",
             "price": 11.99,
             "save": 5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 7
           }
         ]
       }
@@ -19259,6 +19635,11 @@
             "week": "2026-09-09",
             "price": 14.99,
             "save": 11
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "save": 11
           }
         ],
         "granite-bay": [
@@ -19266,11 +19647,21 @@
             "week": "2026-09-09",
             "price": 14.99,
             "save": 11
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "save": 11
           }
         ],
         "rocklin": [
           {
             "week": "2026-09-09",
+            "price": 14.99,
+            "save": 11
+          },
+          {
+            "week": "2026-12-09",
             "price": 14.99,
             "save": 11
           }
@@ -19658,6 +20049,10 @@
           {
             "week": "2026-12-02",
             "price": 8.99
+          },
+          {
+            "week": "2026-12-09",
+            "price": 8.99
           }
         ],
         "granite-bay": [
@@ -19668,6 +20063,10 @@
           {
             "week": "2026-12-02",
             "price": 8.99
+          },
+          {
+            "week": "2026-12-09",
+            "price": 8.99
           }
         ],
         "rocklin": [
@@ -19677,6 +20076,10 @@
           },
           {
             "week": "2026-12-02",
+            "price": 8.99
+          },
+          {
+            "week": "2026-12-09",
             "price": 8.99
           }
         ]
@@ -19695,6 +20098,10 @@
           {
             "week": "2026-12-02",
             "price": 9.99
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99
           }
         ],
         "granite-bay": [
@@ -19705,6 +20112,10 @@
           {
             "week": "2026-12-02",
             "price": 9.99
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99
           }
         ],
         "rocklin": [
@@ -19714,6 +20125,10 @@
           },
           {
             "week": "2026-12-02",
+            "price": 9.99
+          },
+          {
+            "week": "2026-12-09",
             "price": 9.99
           }
         ]
@@ -20203,6 +20618,12 @@
             "price": 18.99,
             "save": 3,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 2,
+            "unitPrice": 1.2494
           }
         ],
         "granite-bay": [
@@ -20217,6 +20638,12 @@
             "price": 18.99,
             "save": 3,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 2,
+            "unitPrice": 1.2494
           }
         ],
         "rocklin": [
@@ -20231,6 +20658,12 @@
             "price": 18.99,
             "save": 3,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 2,
+            "unitPrice": 1.2494
           }
         ]
       }
@@ -20458,6 +20891,11 @@
             "week": "2026-11-11",
             "price": 3.49,
             "save": 0.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 1
           }
         ],
         "granite-bay": [
@@ -20475,6 +20913,11 @@
             "week": "2026-11-11",
             "price": 3.49,
             "save": 0.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 1
           }
         ],
         "rocklin": [
@@ -20492,6 +20935,11 @@
             "week": "2026-11-11",
             "price": 3.49,
             "save": 0.5
+          },
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 1
           }
         ]
       }
@@ -20568,6 +21016,12 @@
             "price": 1.49,
             "save": 1,
             "unitPrice": 0.0931
+          },
+          {
+            "week": "2026-12-09",
+            "price": 1.49,
+            "save": 1,
+            "unitPrice": 0.0931
           }
         ],
         "granite-bay": [
@@ -20588,6 +21042,12 @@
             "price": 1.49,
             "save": 1,
             "unitPrice": 0.0931
+          },
+          {
+            "week": "2026-12-09",
+            "price": 1.49,
+            "save": 1,
+            "unitPrice": 0.0931
           }
         ],
         "rocklin": [
@@ -20605,6 +21065,12 @@
           },
           {
             "week": "2026-11-11",
+            "price": 1.49,
+            "save": 1,
+            "unitPrice": 0.0931
+          },
+          {
+            "week": "2026-12-09",
             "price": 1.49,
             "save": 1,
             "unitPrice": 0.0931
@@ -20801,6 +21267,12 @@
             "price": 12.99,
             "save": 2,
             "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 2,
+            "unitPrice": 0.8119
           }
         ],
         "granite-bay": [
@@ -20815,6 +21287,12 @@
             "price": 12.99,
             "save": 2,
             "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 2,
+            "unitPrice": 0.8119
           }
         ],
         "rocklin": [
@@ -20826,6 +21304,12 @@
           },
           {
             "week": "2026-10-21",
+            "price": 12.99,
+            "save": 2,
+            "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
             "price": 12.99,
             "save": 2,
             "unitPrice": 0.8119
@@ -21358,6 +21842,12 @@
             "price": 18.99,
             "save": 3,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 2,
+            "unitPrice": 1.2494
           }
         ],
         "granite-bay": [
@@ -21372,6 +21862,12 @@
             "price": 18.99,
             "save": 3,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 2,
+            "unitPrice": 1.2494
           }
         ],
         "rocklin": [
@@ -21386,6 +21882,12 @@
             "price": 18.99,
             "save": 3,
             "unitPrice": 1.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 2,
+            "unitPrice": 1.2494
           }
         ]
       }
@@ -22412,6 +22914,11 @@
             "week": "2026-09-23",
             "price": 9.99,
             "save": 7
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 7
           }
         ],
         "granite-bay": [
@@ -22419,11 +22926,21 @@
             "week": "2026-09-23",
             "price": 9.99,
             "save": 7
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 7
           }
         ],
         "rocklin": [
           {
             "week": "2026-09-23",
+            "price": 9.99,
+            "save": 7
+          },
+          {
+            "week": "2026-12-09",
             "price": 9.99,
             "save": 7
           }
@@ -23048,6 +23565,12 @@
             "price": 12.99,
             "save": 2,
             "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 2,
+            "unitPrice": 0.8119
           }
         ],
         "granite-bay": [
@@ -23056,11 +23579,23 @@
             "price": 12.99,
             "save": 2,
             "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 2,
+            "unitPrice": 0.8119
           }
         ],
         "rocklin": [
           {
             "week": "2026-09-30",
+            "price": 12.99,
+            "save": 2,
+            "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
             "price": 12.99,
             "save": 2,
             "unitPrice": 0.8119
@@ -25751,6 +26286,11 @@
             "week": "2026-10-14",
             "price": 11.99,
             "unitPrice": 0.7494
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "unitPrice": 0.7494
           }
         ],
         "granite-bay": [
@@ -25758,11 +26298,21 @@
             "week": "2026-10-14",
             "price": 11.99,
             "unitPrice": 0.7494
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "unitPrice": 0.7494
           }
         ],
         "rocklin": [
           {
             "week": "2026-10-14",
+            "price": 11.99,
+            "unitPrice": 0.7494
+          },
+          {
+            "week": "2026-12-09",
             "price": 11.99,
             "unitPrice": 0.7494
           }
@@ -26126,6 +26676,12 @@
             "price": 9.99,
             "save": 2,
             "unitPrice": 0.6244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 2,
+            "unitPrice": 0.6244
           }
         ],
         "granite-bay": [
@@ -26134,11 +26690,23 @@
             "price": 9.99,
             "save": 2,
             "unitPrice": 0.6244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 2,
+            "unitPrice": 0.6244
           }
         ],
         "rocklin": [
           {
             "week": "2026-10-21",
+            "price": 9.99,
+            "save": 2,
+            "unitPrice": 0.6244
+          },
+          {
+            "week": "2026-12-09",
             "price": 9.99,
             "save": 2,
             "unitPrice": 0.6244
@@ -26713,6 +27281,11 @@
             "week": "2026-11-04",
             "price": 14.99,
             "save": 2
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "save": 2
           }
         ],
         "granite-bay": [
@@ -26726,6 +27299,11 @@
             "week": "2026-11-04",
             "price": 14.99,
             "save": 2
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "save": 2
           }
         ],
         "rocklin": [
@@ -26737,6 +27315,11 @@
           },
           {
             "week": "2026-11-04",
+            "price": 14.99,
+            "save": 2
+          },
+          {
+            "week": "2026-12-09",
             "price": 14.99,
             "save": 2
           }
@@ -26828,6 +27411,12 @@
             "price": 2.99,
             "save": 1,
             "unitPrice": 0.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 2.99,
+            "save": 1,
+            "unitPrice": 0.1869
           }
         ],
         "granite-bay": [
@@ -26848,6 +27437,12 @@
             "price": 2.99,
             "save": 1,
             "unitPrice": 0.1869
+          },
+          {
+            "week": "2026-12-09",
+            "price": 2.99,
+            "save": 1,
+            "unitPrice": 0.1869
           }
         ],
         "rocklin": [
@@ -26865,6 +27460,12 @@
           },
           {
             "week": "2026-12-02",
+            "price": 2.99,
+            "save": 1,
+            "unitPrice": 0.1869
+          },
+          {
+            "week": "2026-12-09",
             "price": 2.99,
             "save": 1,
             "unitPrice": 0.1869
@@ -27612,6 +28213,12 @@
             "price": 12.99,
             "save": 3,
             "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 3,
+            "unitPrice": 0.8119
           }
         ],
         "granite-bay": [
@@ -27620,11 +28227,23 @@
             "price": 12.99,
             "save": 3,
             "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 3,
+            "unitPrice": 0.8119
           }
         ],
         "rocklin": [
           {
             "week": "2026-11-04",
+            "price": 12.99,
+            "save": 3,
+            "unitPrice": 0.8119
+          },
+          {
+            "week": "2026-12-09",
             "price": 12.99,
             "save": 3,
             "unitPrice": 0.8119
@@ -27800,6 +28419,12 @@
             "price": 1.99,
             "save": 1,
             "unitPrice": 0.1244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 2.49,
+            "save": 0.5,
+            "unitPrice": 0.1556
           }
         ],
         "granite-bay": [
@@ -27808,6 +28433,12 @@
             "price": 1.99,
             "save": 1,
             "unitPrice": 0.1244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 2.49,
+            "save": 0.5,
+            "unitPrice": 0.1556
           }
         ],
         "rocklin": [
@@ -27816,6 +28447,12 @@
             "price": 1.99,
             "save": 1,
             "unitPrice": 0.1244
+          },
+          {
+            "week": "2026-12-09",
+            "price": 2.49,
+            "save": 0.5,
+            "unitPrice": 0.1556
           }
         ]
       }
@@ -28334,6 +28971,11 @@
             "week": "2026-11-04",
             "price": 10.95,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.95,
+            "save": 1
           }
         ],
         "granite-bay": [
@@ -28341,11 +28983,21 @@
             "week": "2026-11-04",
             "price": 10.95,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.95,
+            "save": 1
           }
         ],
         "rocklin": [
           {
             "week": "2026-11-04",
+            "price": 10.95,
+            "save": 1
+          },
+          {
+            "week": "2026-12-09",
             "price": 10.95,
             "save": 1
           }
@@ -28362,6 +29014,11 @@
             "week": "2026-11-04",
             "price": 11.45,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.45,
+            "save": 1
           }
         ],
         "granite-bay": [
@@ -28369,11 +29026,21 @@
             "week": "2026-11-04",
             "price": 11.45,
             "save": 1
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.45,
+            "save": 1
           }
         ],
         "rocklin": [
           {
             "week": "2026-11-04",
+            "price": 11.45,
+            "save": 1
+          },
+          {
+            "week": "2026-12-09",
             "price": 11.45,
             "save": 1
           }
@@ -28403,6 +29070,12 @@
             "price": 11.49,
             "save": 0.5,
             "unitPrice": 0.7181
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.49,
+            "save": 0.5,
+            "unitPrice": 0.7181
           }
         ],
         "granite-bay": [
@@ -28423,6 +29096,12 @@
             "price": 11.49,
             "save": 0.5,
             "unitPrice": 0.7181
+          },
+          {
+            "week": "2026-12-09",
+            "price": 11.49,
+            "save": 0.5,
+            "unitPrice": 0.7181
           }
         ],
         "rocklin": [
@@ -28440,6 +29119,12 @@
           },
           {
             "week": "2026-12-02",
+            "price": 11.49,
+            "save": 0.5,
+            "unitPrice": 0.7181
+          },
+          {
+            "week": "2026-12-09",
             "price": 11.49,
             "save": 0.5,
             "unitPrice": 0.7181
@@ -28457,6 +29142,11 @@
             "week": "2026-11-04",
             "price": 14.99,
             "unitPrice": 0.9369
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "unitPrice": 0.9369
           }
         ],
         "granite-bay": [
@@ -28464,11 +29154,21 @@
             "week": "2026-11-04",
             "price": 14.99,
             "unitPrice": 0.9369
+          },
+          {
+            "week": "2026-12-09",
+            "price": 14.99,
+            "unitPrice": 0.9369
           }
         ],
         "rocklin": [
           {
             "week": "2026-11-04",
+            "price": 14.99,
+            "unitPrice": 0.9369
+          },
+          {
+            "week": "2026-12-09",
             "price": 14.99,
             "unitPrice": 0.9369
           }
@@ -28752,7 +29452,7 @@
     },
     {
       "sku": "20242800000",
-      "name": "Grass‑Fed Ground Beef",
+      "name": "Grass-Fed Ground Beef",
       "department": "meat",
       "series": {
         "blue-oaks": [
@@ -28773,6 +29473,12 @@
             "price": 11.99,
             "save": 2,
             "unitPrice": 0.7494
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.99,
+            "save": 3,
+            "unitPrice": 0.6869
           }
         ],
         "granite-bay": [
@@ -28793,6 +29499,12 @@
             "price": 11.99,
             "save": 2,
             "unitPrice": 0.7494
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.99,
+            "save": 3,
+            "unitPrice": 0.6869
           }
         ],
         "rocklin": [
@@ -28813,6 +29525,12 @@
             "price": 11.99,
             "save": 2,
             "unitPrice": 0.7494
+          },
+          {
+            "week": "2026-12-09",
+            "price": 10.99,
+            "save": 3,
+            "unitPrice": 0.6869
           }
         ]
       }
@@ -32503,6 +33221,12 @@
             "price": 13.99,
             "save": 1,
             "unitPrice": 0.8744
+          },
+          {
+            "week": "2026-12-09",
+            "price": 13.99,
+            "save": 1,
+            "unitPrice": 0.8744
           }
         ],
         "granite-bay": [
@@ -32511,11 +33235,23 @@
             "price": 13.99,
             "save": 1,
             "unitPrice": 0.8744
+          },
+          {
+            "week": "2026-12-09",
+            "price": 13.99,
+            "save": 1,
+            "unitPrice": 0.8744
           }
         ],
         "rocklin": [
           {
             "week": "2026-12-02",
+            "price": 13.99,
+            "save": 1,
+            "unitPrice": 0.8744
+          },
+          {
+            "week": "2026-12-09",
             "price": 13.99,
             "save": 1,
             "unitPrice": 0.8744
@@ -32662,72 +33398,1015 @@
           }
         ]
       }
+    },
+    {
+      "sku": "81406701800",
+      "name": "Lil' Ninja Kishu Seedless Mandarins",
+      "department": "produce",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 2,
+            "unitPrice": 0.3744
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 2,
+            "unitPrice": 0.3744
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 2,
+            "unitPrice": 0.3744
+          }
+        ]
+      }
+    },
+    {
+      "sku": "23311100000",
+      "name": "Maker's Reserve 3-Year Extra Sharp White Cheddar",
+      "department": "specialty-cheese",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 17.99,
+            "save": 2,
+            "unitPrice": 1.1244
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 17.99,
+            "save": 2,
+            "unitPrice": 1.1244
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 17.99,
+            "save": 2,
+            "unitPrice": 1.1244
+          }
+        ]
+      }
+    },
+    {
+      "sku": "85001748068",
+      "name": "La Tourangelle Nugget Market California Extra Virgin Olive Oil",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 10,
+            "unitPrice": 0.7686
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 10,
+            "unitPrice": 0.7686
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 12.99,
+            "save": 10,
+            "unitPrice": 0.7686
+          }
+        ]
+      }
+    },
+    {
+      "sku": "3626",
+      "name": "Meyer Lemons",
+      "department": "produce",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 2.99,
+            "save": 2,
+            "unitPrice": 0.1869
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 2.99,
+            "save": 2,
+            "unitPrice": 0.1869
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 2.99,
+            "save": 2,
+            "unitPrice": 0.1869
+          }
+        ]
+      }
+    },
+    {
+      "sku": "71575650018",
+      "name": "Mixed Berry Trio",
+      "department": "produce",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 2
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 2
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 2
+          }
+        ]
+      }
+    },
+    {
+      "sku": "74712",
+      "name": "Bunched Spinach",
+      "department": "produce",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 2.49,
+            "save": 1
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 2.49,
+            "save": 1
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 2.49,
+            "save": 1
+          }
+        ]
+      }
+    },
+    {
+      "sku": "20166500000",
+      "name": "Boneless & Skinless Chicken Thighs",
+      "department": "meat",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 2.5,
+            "unitPrice": 0.4369
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 2.5,
+            "unitPrice": 0.4369
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 2.5,
+            "unitPrice": 0.4369
+          }
+        ]
+      }
+    },
+    {
+      "sku": "81836002676",
+      "name": "Grass-Fed Ribeye Steaks",
+      "department": "meat",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 45.99,
+            "save": 3
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 45.99,
+            "save": 3
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 45.99,
+            "save": 3
+          }
+        ]
+      }
+    },
+    {
+      "sku": "1360000012",
+      "name": "Diamond Crystal Kosher Salt",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 7.99,
+            "save": 3
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 7.99,
+            "save": 3
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 7.99,
+            "save": 3
+          }
+        ]
+      }
+    },
+    {
+      "sku": "7613209010",
+      "name": "Sun Luck La Yu Chili Oil",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 2
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 2
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 3.49,
+            "save": 2
+          }
+        ]
+      }
+    },
+    {
+      "sku": "68243040010",
+      "name": "Voss Water",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 1,
+            "save": 0.79
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 1,
+            "save": 0.79
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 1,
+            "save": 0.79
+          }
+        ]
+      }
+    },
+    {
+      "sku": "71099600043",
+      "name": "Nonna Pia’s Balsamic Glaze",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 3.5
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 3.5
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 3.5
+          }
+        ]
+      }
+    },
+    {
+      "sku": "85006680408",
+      "name": "Peppertux Farms Pistachio Drizzle",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 3
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 3
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 3
+          }
+        ]
+      }
+    },
+    {
+      "sku": "86081300030",
+      "name": "Mustapha’s Harissa Moroccan Hot Sauce",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 3
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 3
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 3.99,
+            "save": 3
+          }
+        ]
+      }
+    },
+    {
+      "sku": "86000908285",
+      "name": "Graza Extra Virgin Olive Oil",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 11
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 11
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 11
+          }
+        ]
+      }
+    },
+    {
+      "sku": "67562537119",
+      "name": "One Degree Sprouted Rolled Oats",
+      "department": "staples",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 6
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 6
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 5.99,
+            "save": 6
+          }
+        ]
+      }
+    },
+    {
+      "sku": "3410057636",
+      "name": "Budweiser, Coors, or Miller 12‑Packs",
+      "department": "adult-beverages",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 5
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 5
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 5
+          }
+        ]
+      }
+    },
+    {
+      "sku": "8600325506",
+      "name": "The Prisoner",
+      "department": "adult-beverages",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 39.99,
+            "save": 30
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 39.99,
+            "save": 30
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 39.99,
+            "save": 30
+          }
+        ]
+      }
+    },
+    {
+      "sku": "8811011050",
+      "name": "Tanqueray Gin",
+      "department": "adult-beverages",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 18
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 18
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 18
+          }
+        ]
+      }
+    },
+    {
+      "sku": "70343200002",
+      "name": "Rutherford Road Cabernet Sauvignon",
+      "department": "adult-beverages",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 16.99,
+            "save": 23
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 16.99,
+            "save": 23
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 16.99,
+            "save": 23
+          }
+        ]
+      }
+    },
+    {
+      "sku": "72105901750",
+      "name": "Skyy Vodka 1.75l",
+      "department": "adult-beverages",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 13
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 13
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 19.99,
+            "save": 13
+          }
+        ]
+      }
+    },
+    {
+      "sku": "85265700741",
+      "name": "Castle & Key Kentucky Straight Bourbon Whiskey",
+      "department": "adult-beverages",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 20
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 20
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 20
+          }
+        ]
+      }
+    },
+    {
+      "sku": "2795814182",
+      "name": "Creamy Goat Brie",
+      "department": "specialty-cheese",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 2
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 2
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 11.99,
+            "save": 2
+          }
+        ]
+      }
+    },
+    {
+      "sku": "23311000000",
+      "name": "Maker's Reserve 10-Year Extra Sharp White Cheddar",
+      "department": "specialty-cheese",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 33.99,
+            "save": 3,
+            "unitPrice": 2.1244
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 33.99,
+            "save": 3,
+            "unitPrice": 2.1244
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 33.99,
+            "save": 3,
+            "unitPrice": 2.1244
+          }
+        ]
+      }
+    },
+    {
+      "sku": "23352300000",
+      "name": "Saint Agur",
+      "department": "specialty-cheese",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 2,
+            "unitPrice": 1.8744
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 2,
+            "unitPrice": 1.8744
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 29.99,
+            "save": 2,
+            "unitPrice": 1.8744
+          }
+        ]
+      }
+    },
+    {
+      "sku": "931732010005",
+      "name": "Marinated Sheep and Goat Cheese",
+      "department": "specialty-cheese",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 13.99,
+            "save": 2
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 13.99,
+            "save": 2
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 13.99,
+            "save": 2
+          }
+        ]
+      }
+    },
+    {
+      "sku": "2391",
+      "name": "Cocoa Pistachio Shakerato",
+      "department": "coffee-bar",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 5.25,
+            "save": 0.25
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 5.25,
+            "save": 0.25
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 5.25,
+            "save": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "sku": "88112245160",
+      "name": "Double Tuna Zesty Sushi Roll",
+      "department": "kitchen",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 3
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 3
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 3
+          }
+        ]
+      }
+    },
+    {
+      "sku": "88112245161",
+      "name": "Smoky Salmon Volcano Wasabi Tartar Sushi Roll",
+      "department": "kitchen",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 3
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 3
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 9.99,
+            "save": 3
+          }
+        ]
+      }
+    },
+    {
+      "sku": "74597893935",
+      "name": "4\" Grump Trees",
+      "department": "floral",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 14,
+            "save": 1
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 14,
+            "save": 1
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 14,
+            "save": 1
+          }
+        ]
+      }
+    },
+    {
+      "sku": "87919900337",
+      "name": "Crafty Christmas Mixed Bouquet",
+      "department": "floral",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 13,
+            "save": 1
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 13,
+            "save": 1
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 13,
+            "save": 1
+          }
+        ]
+      }
+    },
+    {
+      "sku": "85006973002",
+      "name": "Fat and the Moon Body Care Products",
+      "department": "healthy-living",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": null
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": null
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": null
+          }
+        ]
+      }
+    },
+    {
+      "sku": "5400047618",
+      "name": "Scott Double Roll Bath Tissue",
+      "department": "general-merchandise",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 3
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 3
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": 6.99,
+            "save": 3
+          }
+        ]
+      }
+    },
+    {
+      "sku": "3700016944",
+      "name": "Swiffer Items",
+      "department": "general-merchandise",
+      "series": {
+        "blue-oaks": [
+          {
+            "week": "2026-12-09",
+            "price": null
+          }
+        ],
+        "granite-bay": [
+          {
+            "week": "2026-12-09",
+            "price": null
+          }
+        ],
+        "rocklin": [
+          {
+            "week": "2026-12-09",
+            "price": null
+          }
+        ]
+      }
     }
   ],
   "crossLocation": [
     {
-      "sku": "20010500000",
-      "name": "Pure Air‑Chilled Whole Chickens",
+      "sku": "4770",
+      "name": "Extra Large Avocados",
+      "department": "produce",
+      "prices": {
+        "blue-oaks": 3.49,
+        "granite-bay": 3.49,
+        "rocklin": 3.49
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "20062200000",
+      "name": "Organic Bone‑In Chicken Thighs",
       "department": "meat",
       "prices": {
-        "blue-oaks": 1.99,
-        "granite-bay": 1.99,
-        "rocklin": 1.99
+        "blue-oaks": 5.99,
+        "granite-bay": 5.99,
+        "rocklin": 5.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "20088400000",
-      "name": "Organic Boneless & Skinless Chicken Breasts",
+      "sku": "20911500000",
+      "name": "Peeled & Deveined Prawns",
       "department": "meat",
       "prices": {
-        "blue-oaks": 8.99,
-        "granite-bay": 8.99,
-        "rocklin": 8.99
+        "blue-oaks": 10.99,
+        "granite-bay": 10.99,
+        "rocklin": 10.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "2724145421",
-      "name": "Gulf Prawns",
-      "department": "meat",
-      "prices": {
-        "blue-oaks": 27.99,
-        "granite-bay": 27.99,
-        "rocklin": 27.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "20909300000",
-      "name": "Gulf Prawns",
-      "department": "meat",
-      "prices": {
-        "blue-oaks": 13.99,
-        "granite-bay": 13.99,
-        "rocklin": 13.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "2830086412",
-      "name": "Shamrock Farms Rockin’ Protein",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 9.99,
-        "granite-bay": 9.99,
-        "rocklin": 9.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "3114200069",
-      "name": "Sliced Fresh Mozzarella Log",
+      "sku": "2795821201",
+      "name": "Plain Chèvre Log",
       "department": "specialty-cheese",
       "prices": {
         "blue-oaks": 8.99,
@@ -32738,8 +34417,68 @@
       "spread": 0
     },
     {
-      "sku": "7274506369",
-      "name": "Ground Chicken",
+      "sku": "23348500000",
+      "name": "Roquefort",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 26.99,
+        "granite-bay": 26.99,
+        "rocklin": 26.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "20070500000",
+      "name": "Organic Whole Chickens",
+      "department": "meat",
+      "prices": {
+        "blue-oaks": 3.99,
+        "granite-bay": 3.99,
+        "rocklin": 3.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "20905800000",
+      "name": "Black Cod Fillets",
+      "department": "meat",
+      "prices": {
+        "blue-oaks": 14.99,
+        "granite-bay": 14.99,
+        "rocklin": 14.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "81005635002",
+      "name": "Snake River Farms Wagyu Beef Jerky",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 7.99,
+        "granite-bay": 7.99,
+        "rocklin": 7.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "86001118160",
+      "name": "My Forest Meatless Proteins",
+      "department": "deli",
+      "prices": {
+        "blue-oaks": 5.99,
+        "granite-bay": 5.99,
+        "rocklin": 5.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "20062000000",
+      "name": "Organic Chicken Party Wings",
       "department": "meat",
       "prices": {
         "blue-oaks": 4.99,
@@ -32750,92 +34489,56 @@
       "spread": 0
     },
     {
-      "sku": "3114200010",
-      "name": "Espresso Mascarpone",
-      "department": "specialty-cheese",
+      "sku": "71706713303",
+      "name": "Wellington Assorted Crackers",
+      "department": "staples",
       "prices": {
-        "blue-oaks": 5.49,
-        "granite-bay": 5.49,
-        "rocklin": 5.49
+        "blue-oaks": 4.99,
+        "granite-bay": 4.99,
+        "rocklin": 4.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "3114200011",
-      "name": "Mascarpone",
-      "department": "specialty-cheese",
+      "sku": "2",
+      "name": "2 Towns Ciders 6‑Packs",
+      "department": "adult-beverages",
       "prices": {
-        "blue-oaks": 5.49,
-        "granite-bay": 5.49,
-        "rocklin": 5.49
+        "blue-oaks": 11.99,
+        "granite-bay": 11.99,
+        "rocklin": 11.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "3114200012",
-      "name": "Mascarpone",
-      "department": "specialty-cheese",
-      "prices": {
-        "blue-oaks": 8.99,
-        "granite-bay": 8.99,
-        "rocklin": 8.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "3114200183",
-      "name": "Ricotta con Latte",
-      "department": "specialty-cheese",
-      "prices": {
-        "blue-oaks": 5.99,
-        "granite-bay": 5.99,
-        "rocklin": 5.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "20222900000",
-      "name": "Top Sirloin Steaks",
+      "sku": "81836002617",
+      "name": "Ground Beef",
       "department": "meat",
       "prices": {
-        "blue-oaks": 16.99,
-        "granite-bay": 16.99,
-        "rocklin": 16.99
+        "blue-oaks": 11.99,
+        "granite-bay": 11.99,
+        "rocklin": 11.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "88112245115",
-      "name": "Tempura Shrimp Roll",
-      "department": "kitchen",
+      "sku": "8596800100",
+      "name": "Golden Star Jasmine Rice",
+      "department": "staples",
       "prices": {
-        "blue-oaks": 10.95,
-        "granite-bay": 10.95,
-        "rocklin": 10.95
+        "blue-oaks": 6.99,
+        "granite-bay": 6.99,
+        "rocklin": 6.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "20062300000",
-      "name": "Organic Thin-Sliced Boneless & Skinless Chicken Breasts",
-      "department": "meat",
-      "prices": {
-        "blue-oaks": 8.99,
-        "granite-bay": 8.99,
-        "rocklin": 8.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "81119601248",
-      "name": "Blackwood For Men Products",
+      "sku": "72778300303",
+      "name": "New Chapter Multivitamins",
       "department": "healthy-living",
       "prices": {
         "blue-oaks": null,
@@ -32846,25 +34549,13 @@
       "spread": 0
     },
     {
-      "sku": "7",
-      "name": "7-Up 10-Pack Mini Cans",
-      "department": "staples",
+      "sku": "9109382245",
+      "name": "Good ‘N’ Fun Triple Flavor Kabobs Rawhide Dog Chews",
+      "department": "general-merchandise",
       "prices": {
-        "blue-oaks": 5.99,
-        "granite-bay": 5.99,
-        "rocklin": 5.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "81836002085",
-      "name": "Steakhouse Blend Burger Patties",
-      "department": "meat",
-      "prices": {
-        "blue-oaks": 17.99,
-        "granite-bay": 17.99,
-        "rocklin": 17.99
+        "blue-oaks": 9.99,
+        "granite-bay": 9.99,
+        "rocklin": 9.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
@@ -32906,37 +34597,61 @@
       "spread": 0
     },
     {
-      "sku": "60888300006",
-      "name": "Eternal Natural Alkaline Spring Water",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 3.5,
-        "granite-bay": 3.5,
-        "rocklin": 3.5
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "3077217568",
-      "name": "Cascade Platinum Plus Dishwasher ActionPacs",
-      "department": "general-merchandise",
-      "prices": {
-        "blue-oaks": 19.99,
-        "granite-bay": 19.99,
-        "rocklin": 19.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "1299-516",
-      "name": "Premium Beef New York Steaks",
+      "sku": "20017200000",
+      "name": "Pure Air‑Chilled Chicken Drumsticks, Value Pack",
       "department": "meat",
       "prices": {
-        "blue-oaks": 19.99,
-        "granite-bay": 19.99,
-        "rocklin": 19.99
+        "blue-oaks": 1.99,
+        "granite-bay": 1.99,
+        "rocklin": 1.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "7514024514",
+      "name": "Crystal Geyser Spring Water",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 3.99,
+        "granite-bay": 3.99,
+        "rocklin": 3.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "23347200000",
+      "name": "Humboldt Fog",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 30.99,
+        "granite-bay": 30.99,
+        "rocklin": 30.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "7102233028",
+      "name": "Mariani Dried Mango",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 9.99,
+        "granite-bay": 9.99,
+        "rocklin": 9.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "70125300200",
+      "name": "Gruet Brut Sparkling Wine",
+      "department": "adult-beverages",
+      "prices": {
+        "blue-oaks": 14.99,
+        "granite-bay": 14.99,
+        "rocklin": 14.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
@@ -32966,9 +34681,45 @@
       "spread": 0
     },
     {
-      "sku": "22232900000",
-      "name": "Roasted Yams with Bacon Vinaigrette",
-      "department": "kitchen",
+      "sku": "23333500000",
+      "name": "Cambozola",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 19.99,
+        "granite-bay": 19.99,
+        "rocklin": 19.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "93277",
+      "name": "Organic Baby Broccoli",
+      "department": "produce",
+      "prices": {
+        "blue-oaks": 3.49,
+        "granite-bay": 3.49,
+        "rocklin": 3.49
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "94759",
+      "name": "Organic Butternut Squash",
+      "department": "produce",
+      "prices": {
+        "blue-oaks": 1.49,
+        "granite-bay": 1.49,
+        "rocklin": 1.49
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "5065-566",
+      "name": "Atlantic Salmon Fillets",
+      "department": "meat",
       "prices": {
         "blue-oaks": 12.99,
         "granite-bay": 12.99,
@@ -32978,49 +34729,73 @@
       "spread": 0
     },
     {
-      "sku": "20423300000",
-      "name": "Homestyle Meatloaf",
-      "department": "meat",
+      "sku": "23333600000",
+      "name": "Mushroom Brie",
+      "department": "specialty-cheese",
       "prices": {
-        "blue-oaks": 8.99,
-        "granite-bay": 8.99,
-        "rocklin": 8.99
+        "blue-oaks": 19.99,
+        "granite-bay": 19.99,
+        "rocklin": 19.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "72462400102",
-      "name": "J California Cuvée Sparkling Wine",
+      "sku": "85065100511",
+      "name": "La Gioiosa Prosecco",
       "department": "adult-beverages",
       "prices": {
-        "blue-oaks": 17.99,
-        "granite-bay": 17.99,
-        "rocklin": 17.99
+        "blue-oaks": 9.99,
+        "granite-bay": 9.99,
+        "rocklin": 9.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "94428",
-      "name": "Organic Fuyu Persimmons",
-      "department": "produce",
+      "sku": "20240000000",
+      "name": "Grass-Fed Beef Boneless Chuck Roasts",
+      "department": "meat",
       "prices": {
-        "blue-oaks": 3.99,
-        "granite-bay": 3.99,
-        "rocklin": 3.99
+        "blue-oaks": 12.99,
+        "granite-bay": 12.99,
+        "rocklin": 12.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "4",
-      "name": "Pecan Tartlet 4\"",
-      "department": "bakery",
+      "sku": "22160900000",
+      "name": "Herbed Carrots",
+      "department": "kitchen",
       "prices": {
-        "blue-oaks": 5.99,
-        "granite-bay": 5.99,
-        "rocklin": 5.99
+        "blue-oaks": 11.99,
+        "granite-bay": 11.99,
+        "rocklin": 11.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "20240500000",
+      "name": "Grass-Fed Beef Stew Meat",
+      "department": "meat",
+      "prices": {
+        "blue-oaks": 9.99,
+        "granite-bay": 9.99,
+        "rocklin": 9.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "7431020084",
+      "name": "Triple Crème Brie",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 14.99,
+        "granite-bay": 14.99,
+        "rocklin": 14.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
@@ -33038,13 +34813,49 @@
       "spread": 0
     },
     {
-      "sku": "20241700000",
-      "name": "Grass‑Fed Beef Bone‑In Short Ribs",
+      "sku": "20115000000",
+      "name": "Wagyu Beef Short Ribs",
       "department": "meat",
       "prices": {
-        "blue-oaks": 13.99,
-        "granite-bay": 13.99,
-        "rocklin": 13.99
+        "blue-oaks": 12.99,
+        "granite-bay": 12.99,
+        "rocklin": 12.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "3029",
+      "name": "Satsuma Mandarins",
+      "department": "produce",
+      "prices": {
+        "blue-oaks": 2.49,
+        "granite-bay": 2.49,
+        "rocklin": 2.49
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "88112245015",
+      "name": "Dynamite Salmon Sushi Roll",
+      "department": "kitchen",
+      "prices": {
+        "blue-oaks": 10.95,
+        "granite-bay": 10.95,
+        "rocklin": 10.95
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "88112245016",
+      "name": "Dynamite Tuna Sushi Roll",
+      "department": "kitchen",
+      "prices": {
+        "blue-oaks": 11.45,
+        "granite-bay": 11.45,
+        "rocklin": 11.45
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
@@ -33062,33 +34873,9 @@
       "spread": 0
     },
     {
-      "sku": "81907201047",
-      "name": "Organic Mandarins",
-      "department": "produce",
-      "prices": {
-        "blue-oaks": 5.99,
-        "granite-bay": 5.99,
-        "rocklin": 5.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "93029",
-      "name": "Organic Satsuma Mandarins",
-      "department": "produce",
-      "prices": {
-        "blue-oaks": 3.49,
-        "granite-bay": 3.49,
-        "rocklin": 3.49
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "82761500096",
-      "name": "Quinta",
-      "department": "specialty-cheese",
+      "sku": "22201300000",
+      "name": "Sweet Chili Vietnamese Pork Chops",
+      "department": "kitchen",
       "prices": {
         "blue-oaks": 14.99,
         "granite-bay": 14.99,
@@ -33098,301 +34885,13 @@
       "spread": 0
     },
     {
-      "sku": "4256300973",
-      "name": "Woodstock Sugars",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 4.99,
-        "granite-bay": 4.99,
-        "rocklin": 4.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "23673",
-      "name": "Organic Meyer Lemons",
-      "department": "produce",
-      "prices": {
-        "blue-oaks": 5.99,
-        "granite-bay": 5.99,
-        "rocklin": 5.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "94627",
-      "name": "Organic Green or Lacinato Kale",
-      "department": "produce",
-      "prices": {
-        "blue-oaks": 2.5,
-        "granite-bay": 2.5,
-        "rocklin": 2.5
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "94130",
-      "name": "Organic Pink Lady Apples",
-      "department": "produce",
-      "prices": {
-        "blue-oaks": 2.99,
-        "granite-bay": 2.99,
-        "rocklin": 2.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "93507",
-      "name": "Organic Cosmic Crisp Apples",
-      "department": "produce",
-      "prices": {
-        "blue-oaks": 2.99,
-        "granite-bay": 2.99,
-        "rocklin": 2.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "20509900000",
-      "name": "Sockeye Salmon Fillets",
-      "department": "meat",
-      "prices": {
-        "blue-oaks": 22.99,
-        "granite-bay": 22.99,
-        "rocklin": 22.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "20535100000",
-      "name": "Wagyu Boneless Chuck Roast",
+      "sku": "20242800000",
+      "name": "Grass-Fed Ground Beef",
       "department": "meat",
       "prices": {
         "blue-oaks": 10.99,
         "granite-bay": 10.99,
         "rocklin": 10.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "20504500000",
-      "name": "Alaskan Halibut Fillets",
-      "department": "meat",
-      "prices": {
-        "blue-oaks": 31.99,
-        "granite-bay": 31.99,
-        "rocklin": 31.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "857700048",
-      "name": "Butternut Mountain Farm Organic Maple Syrup",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 7.99,
-        "granite-bay": 7.99,
-        "rocklin": 7.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "1580003062",
-      "name": "C&H Pure Cane Sugar",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 3.99,
-        "granite-bay": 3.99,
-        "rocklin": 3.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "7819205055",
-      "name": "Kuhne Sauerkraut",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 4.99,
-        "granite-bay": 4.99,
-        "rocklin": 4.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "80009100115",
-      "name": "Rega San Marzano Tomatoes",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 4.99,
-        "granite-bay": 4.99,
-        "rocklin": 4.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "81000156156",
-      "name": "Birch Benders Fudge Brownie Mix",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 4.99,
-        "granite-bay": 4.99,
-        "rocklin": 4.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "81000513444",
-      "name": "Laird Superfood Creamer Protein Sweet & Creamy",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 7.99,
-        "granite-bay": 7.99,
-        "rocklin": 7.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "81008476118",
-      "name": "Fond Tallow",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 9.99,
-        "granite-bay": 9.99,
-        "rocklin": 9.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "85000373433",
-      "name": "Emirelli Wood Fired Grilled Pitted Olives",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 6.99,
-        "granite-bay": 6.99,
-        "rocklin": 6.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "85005283269",
-      "name": "Regalis Winter Black Truffle Honeycomb",
-      "department": "staples",
-      "prices": {
-        "blue-oaks": 9.99,
-        "granite-bay": 9.99,
-        "rocklin": 9.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "1162801799",
-      "name": "Whitehall Lane Merlot",
-      "department": "adult-beverages",
-      "prices": {
-        "blue-oaks": 16.99,
-        "granite-bay": 16.99,
-        "rocklin": 16.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "3125900590",
-      "name": "Gray Whale Vodka",
-      "department": "adult-beverages",
-      "prices": {
-        "blue-oaks": 19.99,
-        "granite-bay": 19.99,
-        "rocklin": 19.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "8366410736",
-      "name": "Glenfiddich 12‑Year‑Old Single Malt Scotch Whisky",
-      "department": "adult-beverages",
-      "prices": {
-        "blue-oaks": 32.99,
-        "granite-bay": 32.99,
-        "rocklin": 32.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "8383701000",
-      "name": "Honig Sauvignon Blanc",
-      "department": "adult-beverages",
-      "prices": {
-        "blue-oaks": 19.99,
-        "granite-bay": 19.99,
-        "rocklin": 19.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "84037270723",
-      "name": "J. Boulon Morgon Beaujolais Gamay Noir",
-      "department": "adult-beverages",
-      "prices": {
-        "blue-oaks": 9.99,
-        "granite-bay": 9.99,
-        "rocklin": 9.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "85001564002",
-      "name": "Teremana Blanco Tequila",
-      "department": "adult-beverages",
-      "prices": {
-        "blue-oaks": 23.99,
-        "granite-bay": 23.99,
-        "rocklin": 23.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "85972700516",
-      "name": "Bravium Anderson Valley Pinot Noir",
-      "department": "adult-beverages",
-      "prices": {
-        "blue-oaks": 21.99,
-        "granite-bay": 21.99,
-        "rocklin": 21.99
-      },
-      "cheapestLocation": "blue-oaks",
-      "spread": 0
-    },
-    {
-      "sku": "2804",
-      "name": "Frost Bite Mocha",
-      "department": "coffee-bar",
-      "prices": {
-        "blue-oaks": 6.25,
-        "granite-bay": 6.25,
-        "rocklin": 6.25
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
@@ -33410,33 +34909,153 @@
       "spread": 0
     },
     {
-      "sku": "3013410143",
-      "name": "3\" Euro Tree In Vintage Truck",
-      "department": "floral",
+      "sku": "81406701800",
+      "name": "Lil' Ninja Kishu Seedless Mandarins",
+      "department": "produce",
       "prices": {
-        "blue-oaks": 21,
-        "granite-bay": 21,
-        "rocklin": 21
+        "blue-oaks": 5.99,
+        "granite-bay": 5.99,
+        "rocklin": 5.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "79487818987",
-      "name": "Cozy Nights Bouquet",
-      "department": "floral",
+      "sku": "23311100000",
+      "name": "Maker's Reserve 3-Year Extra Sharp White Cheddar",
+      "department": "specialty-cheese",
       "prices": {
-        "blue-oaks": 12,
-        "granite-bay": 12,
-        "rocklin": 12
+        "blue-oaks": 17.99,
+        "granite-bay": 17.99,
+        "rocklin": 17.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "1258770441",
-      "name": "Glad Press’n Seal Clear Food Wrap",
-      "department": "general-merchandise",
+      "sku": "85001748068",
+      "name": "La Tourangelle Nugget Market California Extra Virgin Olive Oil",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 12.99,
+        "granite-bay": 12.99,
+        "rocklin": 12.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "3626",
+      "name": "Meyer Lemons",
+      "department": "produce",
+      "prices": {
+        "blue-oaks": 2.99,
+        "granite-bay": 2.99,
+        "rocklin": 2.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "71575650018",
+      "name": "Mixed Berry Trio",
+      "department": "produce",
+      "prices": {
+        "blue-oaks": 6.99,
+        "granite-bay": 6.99,
+        "rocklin": 6.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "74712",
+      "name": "Bunched Spinach",
+      "department": "produce",
+      "prices": {
+        "blue-oaks": 2.49,
+        "granite-bay": 2.49,
+        "rocklin": 2.49
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "20166500000",
+      "name": "Boneless & Skinless Chicken Thighs",
+      "department": "meat",
+      "prices": {
+        "blue-oaks": 6.99,
+        "granite-bay": 6.99,
+        "rocklin": 6.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "81836002676",
+      "name": "Grass-Fed Ribeye Steaks",
+      "department": "meat",
+      "prices": {
+        "blue-oaks": 45.99,
+        "granite-bay": 45.99,
+        "rocklin": 45.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "1360000012",
+      "name": "Diamond Crystal Kosher Salt",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 7.99,
+        "granite-bay": 7.99,
+        "rocklin": 7.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "7613209010",
+      "name": "Sun Luck La Yu Chili Oil",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 3.49,
+        "granite-bay": 3.49,
+        "rocklin": 3.49
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "68243040010",
+      "name": "Voss Water",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 1,
+        "granite-bay": 1,
+        "rocklin": 1
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "71099600043",
+      "name": "Nonna Pia’s Balsamic Glaze",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 5.99,
+        "granite-bay": 5.99,
+        "rocklin": 5.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "85006680408",
+      "name": "Peppertux Farms Pistachio Drizzle",
+      "department": "staples",
       "prices": {
         "blue-oaks": 3.99,
         "granite-bay": 3.99,
@@ -33446,20 +35065,236 @@
       "spread": 0
     },
     {
-      "sku": "3077219274",
-      "name": "Bounty Select‑A‑Size Paper Towels",
-      "department": "general-merchandise",
+      "sku": "86081300030",
+      "name": "Mustapha’s Harissa Moroccan Hot Sauce",
+      "department": "staples",
       "prices": {
-        "blue-oaks": 21.99,
-        "granite-bay": 21.99,
-        "rocklin": 21.99
+        "blue-oaks": 3.99,
+        "granite-bay": 3.99,
+        "rocklin": 3.99
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
     },
     {
-      "sku": "62845173889",
-      "name": "Caboo Bamboo Flushable Wipes 3‑Pack",
+      "sku": "86000908285",
+      "name": "Graza Extra Virgin Olive Oil",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 9.99,
+        "granite-bay": 9.99,
+        "rocklin": 9.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "67562537119",
+      "name": "One Degree Sprouted Rolled Oats",
+      "department": "staples",
+      "prices": {
+        "blue-oaks": 5.99,
+        "granite-bay": 5.99,
+        "rocklin": 5.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "3410057636",
+      "name": "Budweiser, Coors, or Miller 12‑Packs",
+      "department": "adult-beverages",
+      "prices": {
+        "blue-oaks": 11.99,
+        "granite-bay": 11.99,
+        "rocklin": 11.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "8600325506",
+      "name": "The Prisoner",
+      "department": "adult-beverages",
+      "prices": {
+        "blue-oaks": 39.99,
+        "granite-bay": 39.99,
+        "rocklin": 39.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "8811011050",
+      "name": "Tanqueray Gin",
+      "department": "adult-beverages",
+      "prices": {
+        "blue-oaks": 29.99,
+        "granite-bay": 29.99,
+        "rocklin": 29.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "70343200002",
+      "name": "Rutherford Road Cabernet Sauvignon",
+      "department": "adult-beverages",
+      "prices": {
+        "blue-oaks": 16.99,
+        "granite-bay": 16.99,
+        "rocklin": 16.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "72105901750",
+      "name": "Skyy Vodka 1.75l",
+      "department": "adult-beverages",
+      "prices": {
+        "blue-oaks": 19.99,
+        "granite-bay": 19.99,
+        "rocklin": 19.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "85265700741",
+      "name": "Castle & Key Kentucky Straight Bourbon Whiskey",
+      "department": "adult-beverages",
+      "prices": {
+        "blue-oaks": 29.99,
+        "granite-bay": 29.99,
+        "rocklin": 29.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "2795814182",
+      "name": "Creamy Goat Brie",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 11.99,
+        "granite-bay": 11.99,
+        "rocklin": 11.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "23311000000",
+      "name": "Maker's Reserve 10-Year Extra Sharp White Cheddar",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 33.99,
+        "granite-bay": 33.99,
+        "rocklin": 33.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "23352300000",
+      "name": "Saint Agur",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 29.99,
+        "granite-bay": 29.99,
+        "rocklin": 29.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "931732010005",
+      "name": "Marinated Sheep and Goat Cheese",
+      "department": "specialty-cheese",
+      "prices": {
+        "blue-oaks": 13.99,
+        "granite-bay": 13.99,
+        "rocklin": 13.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "2391",
+      "name": "Cocoa Pistachio Shakerato",
+      "department": "coffee-bar",
+      "prices": {
+        "blue-oaks": 5.25,
+        "granite-bay": 5.25,
+        "rocklin": 5.25
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "88112245160",
+      "name": "Double Tuna Zesty Sushi Roll",
+      "department": "kitchen",
+      "prices": {
+        "blue-oaks": 9.99,
+        "granite-bay": 9.99,
+        "rocklin": 9.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "88112245161",
+      "name": "Smoky Salmon Volcano Wasabi Tartar Sushi Roll",
+      "department": "kitchen",
+      "prices": {
+        "blue-oaks": 9.99,
+        "granite-bay": 9.99,
+        "rocklin": 9.99
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "74597893935",
+      "name": "4\" Grump Trees",
+      "department": "floral",
+      "prices": {
+        "blue-oaks": 14,
+        "granite-bay": 14,
+        "rocklin": 14
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "87919900337",
+      "name": "Crafty Christmas Mixed Bouquet",
+      "department": "floral",
+      "prices": {
+        "blue-oaks": 13,
+        "granite-bay": 13,
+        "rocklin": 13
+      },
+      "cheapestLocation": "blue-oaks",
+      "spread": 0
+    },
+    {
+      "sku": "85006973002",
+      "name": "Fat and the Moon Body Care Products",
+      "department": "healthy-living",
+      "prices": {
+        "blue-oaks": null,
+        "granite-bay": null,
+        "rocklin": null
+      },
+      "cheapestLocation": null,
+      "spread": 0
+    },
+    {
+      "sku": "5400047618",
+      "name": "Scott Double Roll Bath Tissue",
       "department": "general-merchandise",
       "prices": {
         "blue-oaks": 6.99,
@@ -33468,14 +35303,89 @@
       },
       "cheapestLocation": "blue-oaks",
       "spread": 0
+    },
+    {
+      "sku": "3700016944",
+      "name": "Swiffer Items",
+      "department": "general-merchandise",
+      "prices": {
+        "blue-oaks": null,
+        "granite-bay": null,
+        "rocklin": null
+      },
+      "cheapestLocation": null,
+      "spread": 0
     }
   ],
   "weekOverWeek": [
     {
       "location": "blue-oaks",
-      "week": "2026-12-02",
-      "prevWeek": "2026-11-25",
+      "week": "2026-12-09",
+      "prevWeek": "2026-12-02",
       "new": [
+        "81406701800",
+        "23311100000",
+        "85001748068",
+        "3626",
+        "71575650018",
+        "74712",
+        "20166500000",
+        "81836002676",
+        "1360000012",
+        "7613209010",
+        "68243040010",
+        "71099600043",
+        "85006680408",
+        "86081300030",
+        "86000908285",
+        "67562537119",
+        "3410057636",
+        "8600325506",
+        "8811011050",
+        "70343200002",
+        "72105901750",
+        "85265700741",
+        "2795814182",
+        "23311000000",
+        "23352300000",
+        "931732010005",
+        "2391",
+        "88112245160",
+        "88112245161",
+        "74597893935",
+        "87919900337",
+        "85006973002",
+        "5400047618",
+        "3700016944"
+      ],
+      "dropped": [
+        "20010500000",
+        "20088400000",
+        "2724145421",
+        "20909300000",
+        "2830086412",
+        "3114200069",
+        "7274506369",
+        "3114200010",
+        "3114200011",
+        "3114200012",
+        "3114200183",
+        "20222900000",
+        "88112245115",
+        "20062300000",
+        "81119601248",
+        "7",
+        "81836002085",
+        "60888300006",
+        "3077217568",
+        "1299-516",
+        "22232900000",
+        "20423300000",
+        "72462400102",
+        "94428",
+        "4",
+        "20241700000",
+        "81907201047",
         "93029",
         "82761500096",
         "4256300973",
@@ -33503,133 +35413,130 @@
         "85001564002",
         "85972700516",
         "2804",
-        "22111700000",
         "3013410143",
         "79487818987",
         "1258770441",
         "3077219274",
         "62845173889"
       ],
-      "dropped": [
-        "4770",
-        "7274554369",
-        "3",
-        "85936900160",
-        "20017700000",
-        "1804-543",
-        "20062000000",
-        "9041-567",
-        "73859",
-        "20089100000",
-        "2724179330",
-        "20503600000",
-        "20900400000",
-        "85003301319",
-        "8469240054",
-        "2",
-        "20142700000",
-        "20220300000",
-        "6-",
-        "22119600000",
-        "87902600038",
-        "85624700513",
-        "750304749715",
-        "2925",
-        "73395299710",
-        "3440",
-        "88112245096",
-        "76211",
-        "5",
-        "20240200000",
-        "22113900000",
-        "4012",
-        "20242800000",
-        "514-200937",
-        "22223200000",
-        "7224054679",
-        "94817",
-        "94017",
-        "73883",
-        "510",
-        "521-200938",
-        "20371900000",
-        "20397100000",
-        "2724158554",
-        "00902-524",
-        "7514035001",
-        "85367200291",
-        "800629080458",
-        "8378367663",
-        "9754610200",
-        "61994700002",
-        "85936900163",
-        "86001079386",
-        "89145100088",
-        "24118000000",
-        "24118400000",
-        "24122200000",
-        "24138100000",
-        "24500500000",
-        "8",
-        "22112600000",
-        "22123300000",
-        "22152700000",
-        "0022743900000",
-        "0022744400000",
-        "67048010012",
-        "85000658120",
-        "66783801758",
-        "4817",
-        "94091",
-        "73930",
-        "75363",
-        "22154000000",
-        "2107800022"
-      ],
       "returning": [
-        "20010500000",
-        "20088400000",
-        "2724145421",
-        "20909300000",
-        "2830086412",
-        "3114200069",
-        "7274506369",
-        "3114200010",
-        "3114200011",
-        "3114200012",
-        "3114200183",
-        "20222900000",
-        "88112245115",
-        "20062300000",
-        "81119601248",
-        "7",
-        "81836002085",
+        "4770",
+        "20062200000",
+        "20911500000",
+        "2795821201",
+        "23348500000",
+        "20070500000",
+        "20905800000",
+        "81005635002",
+        "86001118160",
+        "20062000000",
+        "71706713303",
+        "2",
+        "81836002617",
+        "8596800100",
+        "72778300303",
+        "9109382245",
+        "20017200000",
+        "7514024514",
+        "23347200000",
+        "7102233028",
+        "70125300200",
+        "23333500000",
+        "93277",
+        "94759",
+        "5065-566",
+        "23333600000",
+        "85065100511",
+        "20240000000",
+        "22160900000",
+        "20240500000",
+        "7431020084",
+        "20115000000",
+        "3029",
+        "88112245015",
+        "88112245016",
+        "22201300000",
+        "20242800000"
+      ],
+      "continued": [
         "3110",
         "22113400000",
         "22119000000",
-        "60888300006",
-        "3077217568",
-        "1299-516",
         "24116100000",
         "24118700000",
-        "22232900000",
-        "20423300000",
-        "72462400102",
-        "94428",
-        "4",
         "73878",
-        "20241700000",
-        "22153800000"
-      ],
-      "continued": [
-        "81907201047"
+        "22153800000",
+        "22111700000"
       ]
     },
     {
       "location": "granite-bay",
-      "week": "2026-12-02",
-      "prevWeek": "2026-11-25",
+      "week": "2026-12-09",
+      "prevWeek": "2026-12-02",
       "new": [
+        "81406701800",
+        "23311100000",
+        "85001748068",
+        "3626",
+        "71575650018",
+        "74712",
+        "20166500000",
+        "81836002676",
+        "1360000012",
+        "7613209010",
+        "68243040010",
+        "71099600043",
+        "85006680408",
+        "86081300030",
+        "86000908285",
+        "67562537119",
+        "3410057636",
+        "8600325506",
+        "8811011050",
+        "70343200002",
+        "72105901750",
+        "85265700741",
+        "2795814182",
+        "23311000000",
+        "23352300000",
+        "931732010005",
+        "2391",
+        "88112245160",
+        "88112245161",
+        "74597893935",
+        "87919900337",
+        "85006973002",
+        "5400047618",
+        "3700016944"
+      ],
+      "dropped": [
+        "20010500000",
+        "20088400000",
+        "2724145421",
+        "20909300000",
+        "2830086412",
+        "3114200069",
+        "7274506369",
+        "3114200010",
+        "3114200011",
+        "3114200012",
+        "3114200183",
+        "20222900000",
+        "88112245115",
+        "20062300000",
+        "81119601248",
+        "7",
+        "81836002085",
+        "60888300006",
+        "3077217568",
+        "1299-516",
+        "22232900000",
+        "20423300000",
+        "72462400102",
+        "94428",
+        "4",
+        "20241700000",
+        "81907201047",
         "93029",
         "82761500096",
         "4256300973",
@@ -33657,133 +35564,130 @@
         "85001564002",
         "85972700516",
         "2804",
-        "22111700000",
         "3013410143",
         "79487818987",
         "1258770441",
         "3077219274",
         "62845173889"
       ],
-      "dropped": [
-        "4770",
-        "7274554369",
-        "3",
-        "85936900160",
-        "20017700000",
-        "1804-543",
-        "20062000000",
-        "9041-567",
-        "73859",
-        "20089100000",
-        "2724179330",
-        "20503600000",
-        "20900400000",
-        "85003301319",
-        "8469240054",
-        "2",
-        "20142700000",
-        "20220300000",
-        "6-",
-        "22119600000",
-        "87902600038",
-        "85624700513",
-        "750304749715",
-        "2925",
-        "73395299710",
-        "3440",
-        "88112245096",
-        "76211",
-        "5",
-        "20240200000",
-        "22113900000",
-        "4012",
-        "20242800000",
-        "514-200937",
-        "22223200000",
-        "7224054679",
-        "94817",
-        "94017",
-        "73883",
-        "510",
-        "521-200938",
-        "20371900000",
-        "20397100000",
-        "2724158554",
-        "00902-524",
-        "7514035001",
-        "85367200291",
-        "800629080458",
-        "8378367663",
-        "9754610200",
-        "61994700002",
-        "85936900163",
-        "86001079386",
-        "89145100088",
-        "24118000000",
-        "24118400000",
-        "24122200000",
-        "24138100000",
-        "24500500000",
-        "8",
-        "22112600000",
-        "22123300000",
-        "22152700000",
-        "0022743900000",
-        "0022744400000",
-        "67048010012",
-        "85000658120",
-        "66783801758",
-        "4817",
-        "94091",
-        "73930",
-        "75363",
-        "22154000000",
-        "2107800022"
-      ],
       "returning": [
-        "20010500000",
-        "20088400000",
-        "2724145421",
-        "20909300000",
-        "2830086412",
-        "3114200069",
-        "7274506369",
-        "3114200010",
-        "3114200011",
-        "3114200012",
-        "3114200183",
-        "20222900000",
-        "88112245115",
-        "20062300000",
-        "81119601248",
-        "7",
-        "81836002085",
+        "4770",
+        "20062200000",
+        "20911500000",
+        "2795821201",
+        "23348500000",
+        "20070500000",
+        "20905800000",
+        "81005635002",
+        "86001118160",
+        "20062000000",
+        "71706713303",
+        "2",
+        "81836002617",
+        "8596800100",
+        "72778300303",
+        "9109382245",
+        "20017200000",
+        "7514024514",
+        "23347200000",
+        "7102233028",
+        "70125300200",
+        "23333500000",
+        "93277",
+        "94759",
+        "5065-566",
+        "23333600000",
+        "85065100511",
+        "20240000000",
+        "22160900000",
+        "20240500000",
+        "7431020084",
+        "20115000000",
+        "3029",
+        "88112245015",
+        "88112245016",
+        "22201300000",
+        "20242800000"
+      ],
+      "continued": [
         "3110",
         "22113400000",
         "22119000000",
-        "60888300006",
-        "3077217568",
-        "1299-516",
         "24116100000",
         "24118700000",
-        "22232900000",
-        "20423300000",
-        "72462400102",
-        "94428",
-        "4",
         "73878",
-        "20241700000",
-        "22153800000"
-      ],
-      "continued": [
-        "81907201047"
+        "22153800000",
+        "22111700000"
       ]
     },
     {
       "location": "rocklin",
-      "week": "2026-12-02",
-      "prevWeek": "2026-11-25",
+      "week": "2026-12-09",
+      "prevWeek": "2026-12-02",
       "new": [
+        "81406701800",
+        "23311100000",
+        "85001748068",
+        "3626",
+        "71575650018",
+        "74712",
+        "20166500000",
+        "81836002676",
+        "1360000012",
+        "7613209010",
+        "68243040010",
+        "71099600043",
+        "85006680408",
+        "86081300030",
+        "86000908285",
+        "67562537119",
+        "3410057636",
+        "8600325506",
+        "8811011050",
+        "70343200002",
+        "72105901750",
+        "85265700741",
+        "2795814182",
+        "23311000000",
+        "23352300000",
+        "931732010005",
+        "2391",
+        "88112245160",
+        "88112245161",
+        "74597893935",
+        "87919900337",
+        "85006973002",
+        "5400047618",
+        "3700016944"
+      ],
+      "dropped": [
+        "20010500000",
+        "20088400000",
+        "2724145421",
+        "20909300000",
+        "2830086412",
+        "3114200069",
+        "7274506369",
+        "3114200010",
+        "3114200011",
+        "3114200012",
+        "3114200183",
+        "20222900000",
+        "88112245115",
+        "20062300000",
+        "81119601248",
+        "7",
+        "81836002085",
+        "60888300006",
+        "3077217568",
+        "1299-516",
+        "22232900000",
+        "20423300000",
+        "72462400102",
+        "94428",
+        "4",
+        "20241700000",
+        "81907201047",
         "93029",
         "82761500096",
         "4256300973",
@@ -33811,126 +35715,60 @@
         "85001564002",
         "85972700516",
         "2804",
-        "22111700000",
         "3013410143",
         "79487818987",
         "1258770441",
         "3077219274",
         "62845173889"
       ],
-      "dropped": [
-        "4770",
-        "7274554369",
-        "3",
-        "85936900160",
-        "20017700000",
-        "1804-543",
-        "20062000000",
-        "9041-567",
-        "73859",
-        "20089100000",
-        "2724179330",
-        "20503600000",
-        "20900400000",
-        "85003301319",
-        "8469240054",
-        "2",
-        "20142700000",
-        "20220300000",
-        "6-",
-        "22119600000",
-        "87902600038",
-        "85624700513",
-        "750304749715",
-        "2925",
-        "73395299710",
-        "3440",
-        "88112245096",
-        "76211",
-        "5",
-        "20240200000",
-        "22113900000",
-        "4012",
-        "20242800000",
-        "514-200937",
-        "22223200000",
-        "7224054679",
-        "94817",
-        "94017",
-        "73883",
-        "510",
-        "521-200938",
-        "20371900000",
-        "20397100000",
-        "2724158554",
-        "00902-524",
-        "7514035001",
-        "85367200291",
-        "800629080458",
-        "8378367663",
-        "9754610200",
-        "61994700002",
-        "85936900163",
-        "86001079386",
-        "89145100088",
-        "24118000000",
-        "24118400000",
-        "24122200000",
-        "24138100000",
-        "24500500000",
-        "8",
-        "22112600000",
-        "22123300000",
-        "22152700000",
-        "0022743900000",
-        "0022744400000",
-        "67048010012",
-        "85000658120",
-        "66783801758",
-        "4817",
-        "94091",
-        "73930",
-        "75363",
-        "22154000000",
-        "2107800022"
-      ],
       "returning": [
-        "20010500000",
-        "20088400000",
-        "2724145421",
-        "20909300000",
-        "2830086412",
-        "3114200069",
-        "7274506369",
-        "3114200010",
-        "3114200011",
-        "3114200012",
-        "3114200183",
-        "20222900000",
-        "88112245115",
-        "20062300000",
-        "81119601248",
-        "7",
-        "81836002085",
+        "4770",
+        "20062200000",
+        "20911500000",
+        "2795821201",
+        "23348500000",
+        "20070500000",
+        "20905800000",
+        "81005635002",
+        "86001118160",
+        "20062000000",
+        "71706713303",
+        "2",
+        "81836002617",
+        "8596800100",
+        "72778300303",
+        "9109382245",
+        "20017200000",
+        "7514024514",
+        "23347200000",
+        "7102233028",
+        "70125300200",
+        "23333500000",
+        "93277",
+        "94759",
+        "5065-566",
+        "23333600000",
+        "85065100511",
+        "20240000000",
+        "22160900000",
+        "20240500000",
+        "7431020084",
+        "20115000000",
+        "3029",
+        "88112245015",
+        "88112245016",
+        "22201300000",
+        "20242800000"
+      ],
+      "continued": [
         "3110",
         "22113400000",
         "22119000000",
-        "60888300006",
-        "3077217568",
-        "1299-516",
         "24116100000",
         "24118700000",
-        "22232900000",
-        "20423300000",
-        "72462400102",
-        "94428",
-        "4",
         "73878",
-        "20241700000",
-        "22153800000"
-      ],
-      "continued": [
-        "81907201047"
+        "22153800000",
+        "22111700000"
       ]
     }
   ],
@@ -36449,64 +38287,190 @@
           "name": "Whitehall Lane Merlot",
           "department": "adult-beverages",
           "price": 16.99,
-          "save": 26,
-          "dealScore": 69
+          "save": 26
         },
         {
           "sku": "8366410736",
           "name": "Glenfiddich 12‑Year‑Old Single Malt Scotch Whisky",
           "department": "adult-beverages",
           "price": 32.99,
-          "save": 25,
-          "dealScore": 60
+          "save": 25
         },
         {
           "sku": "3125900590",
           "name": "Gray Whale Vodka",
           "department": "adult-beverages",
           "price": 19.99,
-          "save": 18,
-          "dealScore": 66
+          "save": 18
         },
         {
           "sku": "85972700516",
           "name": "Bravium Anderson Valley Pinot Noir",
           "department": "adult-beverages",
           "price": 21.99,
-          "save": 18,
-          "dealScore": 62
+          "save": 18
         },
         {
           "sku": "72462400102",
           "name": "J California Cuvée Sparkling Wine",
           "department": "adult-beverages",
           "price": 17.99,
-          "save": 17,
-          "dealScore": 54
+          "save": 17
         },
         {
           "sku": "85001564002",
           "name": "Teremana Blanco Tequila",
           "department": "adult-beverages",
           "price": 23.99,
-          "save": 14,
-          "dealScore": 51
+          "save": 14
         },
         {
           "sku": "81008476118",
           "name": "Fond Tallow",
           "department": "staples",
           "price": 9.99,
-          "save": 11,
-          "dealScore": 69
+          "save": 11
         },
         {
           "sku": "85005283269",
           "name": "Regalis Winter Black Truffle Honeycomb",
           "department": "staples",
           "price": 9.99,
-          "save": 10,
+          "save": 10
+        }
+      ]
+    },
+    {
+      "location": "blue-oaks",
+      "week": "2026-12-09",
+      "count": 79,
+      "avgSave": 3.95,
+      "byDepartment": [
+        {
+          "department": "staples",
+          "count": 14,
+          "avgSave": 4.26
+        },
+        {
+          "department": "meat",
+          "count": 14,
+          "avgSave": 2.16
+        },
+        {
+          "department": "specialty-cheese",
+          "count": 11,
+          "avgSave": 2.36
+        },
+        {
+          "department": "produce",
+          "count": 10,
+          "avgSave": 1.2
+        },
+        {
+          "department": "kitchen",
+          "count": 10,
+          "avgSave": 1.44
+        },
+        {
+          "department": "adult-beverages",
+          "count": 9,
+          "avgSave": 14.67
+        },
+        {
+          "department": "general-merchandise",
+          "count": 3,
+          "avgSave": 2.25
+        },
+        {
+          "department": "bakery",
+          "count": 2,
+          "avgSave": 0
+        },
+        {
+          "department": "floral",
+          "count": 2,
+          "avgSave": 1
+        },
+        {
+          "department": "healthy-living",
+          "count": 2,
+          "avgSave": 0
+        },
+        {
+          "department": "deli",
+          "count": 1,
+          "avgSave": 6
+        },
+        {
+          "department": "coffee-bar",
+          "count": 1,
+          "avgSave": 0.25
+        }
+      ],
+      "biggestDeals": [
+        {
+          "sku": "8600325506",
+          "name": "The Prisoner",
+          "department": "adult-beverages",
+          "price": 39.99,
+          "save": 30,
+          "dealScore": 59
+        },
+        {
+          "sku": "70343200002",
+          "name": "Rutherford Road Cabernet Sauvignon",
+          "department": "adult-beverages",
+          "price": 16.99,
+          "save": 23,
           "dealScore": 69
+        },
+        {
+          "sku": "85265700741",
+          "name": "Castle & Key Kentucky Straight Bourbon Whiskey",
+          "department": "adult-beverages",
+          "price": 29.99,
+          "save": 20,
+          "dealScore": 55
+        },
+        {
+          "sku": "8811011050",
+          "name": "Tanqueray Gin",
+          "department": "adult-beverages",
+          "price": 29.99,
+          "save": 18,
+          "dealScore": 52
+        },
+        {
+          "sku": "72105901750",
+          "name": "Skyy Vodka 1.75l",
+          "department": "adult-beverages",
+          "price": 19.99,
+          "save": 13,
+          "dealScore": 55
+        },
+        {
+          "sku": "86000908285",
+          "name": "Graza Extra Virgin Olive Oil",
+          "department": "staples",
+          "price": 9.99,
+          "save": 11,
+          "dealScore": 69
+        },
+        {
+          "sku": "70125300200",
+          "name": "Gruet Brut Sparkling Wine",
+          "department": "adult-beverages",
+          "price": 14.99,
+          "save": 11,
+          "dealScore": 48
+        },
+        {
+          "sku": "85001748068",
+          "name": "La Tourangelle Nugget Market California Extra Virgin Olive Oil",
+          "department": "staples",
+          "price": 12.99,
+          "save": 10,
+          "dealScore": 60
         }
       ]
     },
@@ -39024,64 +40988,190 @@
           "name": "Whitehall Lane Merlot",
           "department": "adult-beverages",
           "price": 16.99,
-          "save": 26,
-          "dealScore": 69
+          "save": 26
         },
         {
           "sku": "8366410736",
           "name": "Glenfiddich 12‑Year‑Old Single Malt Scotch Whisky",
           "department": "adult-beverages",
           "price": 32.99,
-          "save": 25,
-          "dealScore": 60
+          "save": 25
         },
         {
           "sku": "3125900590",
           "name": "Gray Whale Vodka",
           "department": "adult-beverages",
           "price": 19.99,
-          "save": 18,
-          "dealScore": 66
+          "save": 18
         },
         {
           "sku": "85972700516",
           "name": "Bravium Anderson Valley Pinot Noir",
           "department": "adult-beverages",
           "price": 21.99,
-          "save": 18,
-          "dealScore": 62
+          "save": 18
         },
         {
           "sku": "72462400102",
           "name": "J California Cuvée Sparkling Wine",
           "department": "adult-beverages",
           "price": 17.99,
-          "save": 17,
-          "dealScore": 54
+          "save": 17
         },
         {
           "sku": "85001564002",
           "name": "Teremana Blanco Tequila",
           "department": "adult-beverages",
           "price": 23.99,
-          "save": 14,
-          "dealScore": 51
+          "save": 14
         },
         {
           "sku": "81008476118",
           "name": "Fond Tallow",
           "department": "staples",
           "price": 9.99,
-          "save": 11,
-          "dealScore": 69
+          "save": 11
         },
         {
           "sku": "85005283269",
           "name": "Regalis Winter Black Truffle Honeycomb",
           "department": "staples",
           "price": 9.99,
-          "save": 10,
+          "save": 10
+        }
+      ]
+    },
+    {
+      "location": "granite-bay",
+      "week": "2026-12-09",
+      "count": 79,
+      "avgSave": 3.95,
+      "byDepartment": [
+        {
+          "department": "staples",
+          "count": 14,
+          "avgSave": 4.26
+        },
+        {
+          "department": "meat",
+          "count": 14,
+          "avgSave": 2.16
+        },
+        {
+          "department": "specialty-cheese",
+          "count": 11,
+          "avgSave": 2.36
+        },
+        {
+          "department": "produce",
+          "count": 10,
+          "avgSave": 1.2
+        },
+        {
+          "department": "kitchen",
+          "count": 10,
+          "avgSave": 1.44
+        },
+        {
+          "department": "adult-beverages",
+          "count": 9,
+          "avgSave": 14.67
+        },
+        {
+          "department": "general-merchandise",
+          "count": 3,
+          "avgSave": 2.25
+        },
+        {
+          "department": "bakery",
+          "count": 2,
+          "avgSave": 0
+        },
+        {
+          "department": "floral",
+          "count": 2,
+          "avgSave": 1
+        },
+        {
+          "department": "healthy-living",
+          "count": 2,
+          "avgSave": 0
+        },
+        {
+          "department": "deli",
+          "count": 1,
+          "avgSave": 6
+        },
+        {
+          "department": "coffee-bar",
+          "count": 1,
+          "avgSave": 0.25
+        }
+      ],
+      "biggestDeals": [
+        {
+          "sku": "8600325506",
+          "name": "The Prisoner",
+          "department": "adult-beverages",
+          "price": 39.99,
+          "save": 30,
+          "dealScore": 59
+        },
+        {
+          "sku": "70343200002",
+          "name": "Rutherford Road Cabernet Sauvignon",
+          "department": "adult-beverages",
+          "price": 16.99,
+          "save": 23,
           "dealScore": 69
+        },
+        {
+          "sku": "85265700741",
+          "name": "Castle & Key Kentucky Straight Bourbon Whiskey",
+          "department": "adult-beverages",
+          "price": 29.99,
+          "save": 20,
+          "dealScore": 55
+        },
+        {
+          "sku": "8811011050",
+          "name": "Tanqueray Gin",
+          "department": "adult-beverages",
+          "price": 29.99,
+          "save": 18,
+          "dealScore": 52
+        },
+        {
+          "sku": "72105901750",
+          "name": "Skyy Vodka 1.75l",
+          "department": "adult-beverages",
+          "price": 19.99,
+          "save": 13,
+          "dealScore": 55
+        },
+        {
+          "sku": "86000908285",
+          "name": "Graza Extra Virgin Olive Oil",
+          "department": "staples",
+          "price": 9.99,
+          "save": 11,
+          "dealScore": 69
+        },
+        {
+          "sku": "70125300200",
+          "name": "Gruet Brut Sparkling Wine",
+          "department": "adult-beverages",
+          "price": 14.99,
+          "save": 11,
+          "dealScore": 48
+        },
+        {
+          "sku": "85001748068",
+          "name": "La Tourangelle Nugget Market California Extra Virgin Olive Oil",
+          "department": "staples",
+          "price": 12.99,
+          "save": 10,
+          "dealScore": 60
         }
       ]
     },
@@ -41599,80 +43689,206 @@
           "name": "Whitehall Lane Merlot",
           "department": "adult-beverages",
           "price": 16.99,
-          "save": 26,
-          "dealScore": 69
+          "save": 26
         },
         {
           "sku": "8366410736",
           "name": "Glenfiddich 12‑Year‑Old Single Malt Scotch Whisky",
           "department": "adult-beverages",
           "price": 32.99,
-          "save": 25,
-          "dealScore": 60
+          "save": 25
         },
         {
           "sku": "3125900590",
           "name": "Gray Whale Vodka",
           "department": "adult-beverages",
           "price": 19.99,
-          "save": 18,
-          "dealScore": 66
+          "save": 18
         },
         {
           "sku": "85972700516",
           "name": "Bravium Anderson Valley Pinot Noir",
           "department": "adult-beverages",
           "price": 21.99,
-          "save": 18,
-          "dealScore": 62
+          "save": 18
         },
         {
           "sku": "72462400102",
           "name": "J California Cuvée Sparkling Wine",
           "department": "adult-beverages",
           "price": 17.99,
-          "save": 17,
-          "dealScore": 54
+          "save": 17
         },
         {
           "sku": "85001564002",
           "name": "Teremana Blanco Tequila",
           "department": "adult-beverages",
           "price": 23.99,
-          "save": 14,
-          "dealScore": 51
+          "save": 14
         },
         {
           "sku": "81008476118",
           "name": "Fond Tallow",
           "department": "staples",
           "price": 9.99,
-          "save": 11,
-          "dealScore": 69
+          "save": 11
         },
         {
           "sku": "85005283269",
           "name": "Regalis Winter Black Truffle Honeycomb",
           "department": "staples",
           "price": 9.99,
-          "save": 10,
+          "save": 10
+        }
+      ]
+    },
+    {
+      "location": "rocklin",
+      "week": "2026-12-09",
+      "count": 79,
+      "avgSave": 3.95,
+      "byDepartment": [
+        {
+          "department": "staples",
+          "count": 14,
+          "avgSave": 4.26
+        },
+        {
+          "department": "meat",
+          "count": 14,
+          "avgSave": 2.16
+        },
+        {
+          "department": "specialty-cheese",
+          "count": 11,
+          "avgSave": 2.36
+        },
+        {
+          "department": "produce",
+          "count": 10,
+          "avgSave": 1.2
+        },
+        {
+          "department": "kitchen",
+          "count": 10,
+          "avgSave": 1.44
+        },
+        {
+          "department": "adult-beverages",
+          "count": 9,
+          "avgSave": 14.67
+        },
+        {
+          "department": "general-merchandise",
+          "count": 3,
+          "avgSave": 2.25
+        },
+        {
+          "department": "bakery",
+          "count": 2,
+          "avgSave": 0
+        },
+        {
+          "department": "floral",
+          "count": 2,
+          "avgSave": 1
+        },
+        {
+          "department": "healthy-living",
+          "count": 2,
+          "avgSave": 0
+        },
+        {
+          "department": "deli",
+          "count": 1,
+          "avgSave": 6
+        },
+        {
+          "department": "coffee-bar",
+          "count": 1,
+          "avgSave": 0.25
+        }
+      ],
+      "biggestDeals": [
+        {
+          "sku": "8600325506",
+          "name": "The Prisoner",
+          "department": "adult-beverages",
+          "price": 39.99,
+          "save": 30,
+          "dealScore": 59
+        },
+        {
+          "sku": "70343200002",
+          "name": "Rutherford Road Cabernet Sauvignon",
+          "department": "adult-beverages",
+          "price": 16.99,
+          "save": 23,
           "dealScore": 69
+        },
+        {
+          "sku": "85265700741",
+          "name": "Castle & Key Kentucky Straight Bourbon Whiskey",
+          "department": "adult-beverages",
+          "price": 29.99,
+          "save": 20,
+          "dealScore": 55
+        },
+        {
+          "sku": "8811011050",
+          "name": "Tanqueray Gin",
+          "department": "adult-beverages",
+          "price": 29.99,
+          "save": 18,
+          "dealScore": 52
+        },
+        {
+          "sku": "72105901750",
+          "name": "Skyy Vodka 1.75l",
+          "department": "adult-beverages",
+          "price": 19.99,
+          "save": 13,
+          "dealScore": 55
+        },
+        {
+          "sku": "86000908285",
+          "name": "Graza Extra Virgin Olive Oil",
+          "department": "staples",
+          "price": 9.99,
+          "save": 11,
+          "dealScore": 69
+        },
+        {
+          "sku": "70125300200",
+          "name": "Gruet Brut Sparkling Wine",
+          "department": "adult-beverages",
+          "price": 14.99,
+          "save": 11,
+          "dealScore": 48
+        },
+        {
+          "sku": "85001748068",
+          "name": "La Tourangelle Nugget Market California Extra Virgin Olive Oil",
+          "department": "staples",
+          "price": 12.99,
+          "save": 10,
+          "dealScore": 60
         }
       ]
     }
   ],
   "storeOfWeek": {
     "location": "blue-oaks",
-    "strongDeals": 7,
-    "totalDeals": 67
+    "strongDeals": 5,
+    "totalDeals": 79
   },
   "biggestDealOfWeek": {
-    "sku": "3110",
-    "name": "Cara Cara Navel Oranges",
-    "department": "produce",
-    "price": 1.49,
-    "save": 1,
-    "dealScore": 73,
+    "sku": "86001118160",
+    "name": "My Forest Meatless Proteins",
+    "department": "deli",
+    "price": 5.99,
+    "save": 6,
+    "dealScore": 75,
     "location": "blue-oaks"
   }
 }
